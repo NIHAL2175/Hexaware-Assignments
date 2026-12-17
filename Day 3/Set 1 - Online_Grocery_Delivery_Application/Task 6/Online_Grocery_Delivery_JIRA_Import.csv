@@ -1,0 +1,16 @@
+﻿Issue ID,Issue Type,Summary,Description,Priority,Story Points,Epic Name,Parent ID,Labels
+1,Epic,Browse & Search,"Discovering grocery products by category, searching by product name, viewing product details and prices, and filtering products by price and brand.",High,,Browse & Search,,set1
+2,Epic,Cart & Checkout,"Managing grocery cart items, updating quantities, removing unwanted products, and completing secure UPI payments.",Highest,,Cart & Checkout,,set1
+3,Epic,Delivery Tracking,"Selecting delivery addresses and available delivery time slots, tracking order progress, and receiving delivery notifications.",High,,Delivery Tracking,,set1
+4,Story,Browse grocery products by category,"As a customer, I want to browse grocery products by category so that I can easily find the items I need. | Priority: Must Have | Reference Story",Highest,3,,1,Must-Have
+5,Story,Search for products by name,"As a customer, I want to search for products by name so that I can quickly find specific groceries. | Priority: Must Have",Highest,3,,1,Must-Have
+6,Story,View product details and prices,"As a customer, I want to view product details and prices so that I can make informed purchasing decisions. | Priority: Must Have",Highest,3,,1,Must-Have
+7,Story,Filter products by price and brand,"As a customer, I want to filter products by price and brand so that I can find products matching my preferences. | Priority: Could Have",Low,5,,1,Could-Have
+8,Story,Add grocery products to cart,"As a customer, I want to add grocery products to my cart so that I can purchase multiple items together. | Priority: Must Have",Highest,3,,2,Must-Have
+9,Story,Update product quantities in cart,"As a customer, I want to update product quantities in my cart so that I can adjust my order before checkout. | Priority: Must Have | Reference Story: 2 Story Points",Highest,2,,2,Must-Have
+10,Story,Remove products from cart,"As a customer, I want to remove products from my cart so that I can exclude unwanted items. | Priority: Must Have",Highest,2,,2,Must-Have
+11,Story,Pay for grocery orders using UPI,"As a customer, I want to pay for my grocery order using UPI so that I can complete my purchase quickly and securely. | Priority: Must Have (Rewritten after INVEST)",Highest,8,,2,Must-Have
+12,Story,Select a delivery address,"As a customer, I want to select a delivery address so that my groceries are delivered to the correct location. | Priority: Must Have",Highest,5,,3,Must-Have
+13,Story,Choose an available delivery time slot,"As a customer, I want to choose an available delivery time slot so that I can receive groceries at a convenient time. | Priority: Must Have",Highest,5,,3,Must-Have
+14,Story,View grocery order status,"As a customer, I want to view my order status (Confirmed, Packed, Out for Delivery, and Delivered) so that I can understand the current progress of my grocery delivery. | Priority: Must Have (Rewritten after INVEST)",Highest,3,,3,Must-Have
+15,Story,Receive delivery notifications,"As a customer, I want to receive delivery notifications so that I stay informed about my order updates. | Priority: Should Have",Medium,5,,3,Should-Have

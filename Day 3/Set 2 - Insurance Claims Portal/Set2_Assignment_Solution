@@ -1,0 +1,433 @@
+# Set 2 – Insurance Claims Portal
+
+**Project Name:** ClaimEase – Self-Service Insurance Claims Portal  
+**Project Type:** Agile / Scrum  
+**Methodology:** Agile  
+**Sprint Duration:** 2 Weeks
+
+**Business Scenario:** An insurer is building a self-service portal where customers lodge claims, upload documents and track settlement status.
+
+---
+
+## 1. Product Vision & Waterfall-vs-Agile Comparison
+
+### Product Vision Statement
+
+> **For** policyholders who have experienced an insured loss or medical event,
+>
+> **Who** need a fast, transparent, and stress-free way to submit and monitor their insurance claims,
+>
+> **The** ClaimEase Self-Service Insurance Claims Portal
+>
+> **Is a** secure web and mobile portal
+>
+> **That** enables customers to lodge claims in minutes, upload supporting documents, track claim review stages, and receive settlement notifications.
+>
+> **Unlike** traditional phone-and-email claim processes with unclear waiting times,
+>
+> **Our product** provides real-time claim visibility and guided document submission directly to customers.
+
+### Waterfall vs Agile Comparison
+
+| Dimension | Waterfall | Agile (Scrum) |
+|---|---|---|
+| Requirements | Requirements are fixed upfront and documented in detail. | Requirements evolve through a Product Backlog. |
+| Development | Development follows sequential phases. | Development happens in short iterations called Sprints. |
+| Delivery | Product is generally delivered at the end. | Working features are delivered incrementally. |
+| Testing | Testing usually happens after development. | Testing is continuous throughout development. |
+| Customer Feedback | Feedback is generally received at later stages. | Continuous feedback is collected after every Sprint. |
+| Changes | Changes are difficult and expensive. | Changes can be accommodated between Sprints. |
+
+### Why Agile Suits This Programme
+
+Agile is suitable for the Insurance Claims Portal because insurance requirements, compliance rules, customer expectations and claim-processing procedures may change during development.
+
+Through two-week Sprints, the team can initially deliver Claim Registration and Document Upload, followed by Claim Tracking and Settlement Notifications.
+
+Continuous customer feedback helps improve form usability, document submission and claim visibility. Agile also allows early identification of integration and security issues, reducing development risks and unnecessary rework.
+
+Therefore, Agile provides the flexibility, transparency and continuous improvement required for this programme.
+
+---
+
+## 2. Four Epics & 14 User Stories
+
+### Epic 1 – Claim Registration
+
+**Description:** Enables policyholders to authenticate themselves, select active insurance policies, register claims and receive unique claim reference numbers.
+
+| Story ID | User Story | Priority | Story Points |
+|---|---|---|---|
+| US-01 | As a policyholder, I want to log in and select my active policy so that my claim is automatically linked to the right coverage. | High | 3 |
+| US-02 | As a policyholder, I want to enter incident details and submit a claim so that my claim is officially registered. | High | 5 |
+| US-03 | As a policyholder, I want to save an incomplete claim as a draft and resume it later so that I do not lose my progress. | Medium | 3 |
+| US-04 | As a policyholder, I want to receive a unique Claim Reference Number after submission so that I can identify my claim. | High | 1 |
+
+### Epic 2 – Document Upload
+
+**Description:** Allows policyholders to upload, manage and verify supporting documents securely for claim assessment.
+
+| Story ID | User Story | Priority | Story Points |
+|---|---|---|---|
+| US-05 | As a policyholder, I want to upload supporting documents and tag each file by type so that adjusters can review complete evidence. | High | 5 |
+| US-06 | As a policyholder, I want to preview, replace or delete uploaded files before finalising so that I submit accurate documents. | Medium | 3 |
+| US-07 | As a claims adjuster, I want uploaded documents to be automatically virus-scanned and compressed so that the portal stays secure and loads quickly. | High | 8 |
+
+### Epic 3 – Claim Tracking
+
+**Description:** Provides policyholders with visibility into claim status, processing history and additional information requests.
+
+| Story ID | User Story | Priority | Story Points |
+|---|---|---|---|
+| US-08 | As a policyholder, I want to view a visual claim status timeline so that I know the exact stage of my claim. | High | 3 |
+| US-09 | As a policyholder, I want to see the assigned adjuster's notes or requests for missing documents so that I can respond quickly. | High | 3 |
+| US-10 | As a policyholder, I want to filter and search my past and active claims by date or status so that I can easily find a specific claim. | Medium | 2 |
+
+### Epic 4 – Settlement Notifications
+
+**Description:** Keeps policyholders informed about claim registration, status changes, approval and settlement through notification channels.
+
+| Story ID | User Story | Priority | Story Points |
+|---|---|---|---|
+| US-11A | As a policyholder, I want to receive automated email notifications whenever my claim status changes or is settled so that I am promptly informed. | High | 3 |
+| US-11B | As a policyholder, I want to receive an SMS alert when my claim is settled with a link to download my settlement breakdown PDF so that I have instant confirmation and a formal record. | High | 5 |
+| US-12 | As a policyholder, I want to configure my notification preferences so that I receive updates through my preferred channel. | Medium | 2 |
+| US-13 | As a policyholder, I want to view the approved payout amount, deductibles applied and expected bank transfer date so that I understand my settlement. | High | 3 |
+
+**Total:** 4 Epics and 14 User Stories.
+
+---
+
+## 3. INVEST Review & Vertical Story Splitting
+
+### INVEST Principles
+
+| Principle | Meaning |
+|---|---|
+| Independent | Stories should be independently implementable wherever possible. |
+| Negotiable | Details can be discussed and refined by the team. |
+| Valuable | Every story should provide business or customer value. |
+| Estimable | The team should be able to estimate the effort. |
+| Small | Stories should be small enough to complete within a Sprint. |
+| Testable | Stories should have clear acceptance criteria. |
+
+### INVEST Review Summary
+
+| Story ID | Independent | Negotiable | Valuable | Estimable | Small | Testable |
+|---|---|---|---|---|---|---|
+| US-01 | Yes | Yes | Yes | Yes | Yes | Yes |
+| US-02 | Yes | Yes | Yes | Yes | Yes | Yes |
+| US-03 | Yes | Yes | Yes | Yes | Yes | Yes |
+| US-04 | Yes | Yes | Yes | Yes | Yes | Yes |
+| US-05 | Yes | Yes | Yes | Yes | Yes | Yes |
+| US-06 | Yes | Yes | Yes | Yes | Yes | Yes |
+| US-07 | Yes | Yes | Yes | Yes | Yes | Yes |
+| US-08 | Yes | Yes | Yes | Yes | Yes | Yes |
+| US-09 | Yes | Yes | Yes | Yes | Yes | Yes |
+| US-10 | Yes | Yes | Yes | Yes | Yes | Yes |
+| US-11 | Yes | Yes | Yes | No | No | Yes |
+| US-12 | Yes | Yes | Yes | Yes | Yes | Yes |
+| US-13 | Yes | Yes | Yes | Yes | Yes | Yes |
+
+### Story Identified for Splitting
+
+**US-11 – Settlement Notifications**
+
+The original story included multiple notification channels (Email, SMS and Push) and settlement PDF generation in one story.
+
+It was too large and difficult to estimate accurately because it involved multiple customer-facing outcomes.
+
+### Vertical Story Splitting
+
+Instead of splitting the story by technical layers such as database development, backend development and frontend development, it was divided into end-to-end customer-value increments.
+
+**US-11A – Email Status Alert**
+
+As a policyholder, I want to receive automated email notifications whenever my claim status changes or is settled so that I am promptly informed.
+
+**US-11B – SMS Settlement Alert and PDF**
+
+As a policyholder, I want to receive an SMS alert when my claim is settled with a link to download my settlement breakdown PDF so that I have instant confirmation and a formal record.
+
+### Result
+
+The original 13 stories became 14 user stories after splitting US-11.
+
+Both new stories deliver independent customer value and can be estimated and tested separately.
+
+---
+
+## 4. Acceptance Criteria – Claim Registration Stories
+
+Acceptance criteria are written using the Given / When / Then format.
+
+### US-01: Login and Select Active Policy
+
+**Scenario: Display active insurance policies**
+
+- **Given** the policyholder is authenticated on the portal.
+- **When** the policyholder navigates to "Lodge a New Claim".
+- **Then** all active policies linked to their account are displayed with Policy Number, Coverage Type and Expiry Date.
+- **And** expired policies are marked as "Inactive – Not Eligible".
+
+**Scenario: No active policies available**
+
+- **Given** the policyholder is authenticated.
+- **When** the policyholder has no active insurance policies.
+- **Then** the portal displays a message stating "No active policies available for claim registration".
+
+### US-02: Enter Incident Details and Submit Claim
+
+**Scenario 1: Successful claim submission**
+
+- **Given** the policyholder has selected an active insurance policy.
+- **When** they enter a valid Incident Date within the policy period, Incident Type, Description of at least 20 characters and Estimated Amount greater than zero, and click "Submit Claim".
+- **Then** the claim is successfully saved with status "Submitted".
+- **And** a confirmation screen is displayed.
+
+**Scenario 2: Validation failure**
+
+- **Given** the policyholder enters an Incident Date in the future or leaves the Description blank or shorter than 20 characters.
+- **When** they click "Submit Claim".
+- **Then** the submission is blocked.
+- **And** inline error messages are displayed next to the invalid fields.
+- **And** the portal displays "Incident date cannot be in the future" or "Please provide a description of at least 20 characters".
+- **And** no claim record is created.
+
+**Scenario 3: Invalid estimated amount**
+
+- **Given** the policyholder enters an estimated amount of zero or a negative value.
+- **When** they click "Submit Claim".
+- **Then** the portal displays "Estimated amount must be greater than zero".
+- **And** the claim is not submitted.
+
+### US-03: Save and Resume Draft Claim
+
+**Scenario: Save an incomplete claim**
+
+- **Given** the policyholder has partially completed the claim form.
+- **When** they click "Save as Draft".
+- **Then** the incomplete claim is saved with Draft status.
+
+**Scenario: Resume a saved draft**
+
+- **Given** the policyholder has previously saved an incomplete claim.
+- **When** they log in again and navigate to "My Draft Claims".
+- **Then** the saved draft is displayed with previously entered information pre-populated.
+
+### US-04: Generate Unique Claim Reference Number
+
+**Scenario: Generate reference number after successful submission**
+
+- **Given** the policyholder has completed all mandatory fields correctly.
+- **When** the claim is successfully submitted and the claim record is persisted.
+- **Then** the system generates a unique Claim Reference Number.
+- **And** the reference number is displayed on the confirmation screen.
+- **And** the reference number is sent to the policyholder's registered email address.
+
+---
+
+## 5. Planning Poker Estimation, Outlier Discussion & Total Backlog Size
+
+### Planning Poker Scale
+
+The team uses the following Planning Poker Fibonacci-style values:
+
+| Story Points | Complexity |
+|---|---|
+| 1 | Very Low |
+| 2 | Low |
+| 3 | Medium |
+| 5 | Moderate |
+| 8 | High |
+| 13 | Very High |
+
+### Estimated Product Backlog
+
+| Story ID | Epic | User Story Summary | Story Points |
+|---|---|---|---:|
+| US-01 | Claim Registration | Login and select active policy | 3 |
+| US-02 | Claim Registration | Enter incident details and submit claim | 5 |
+| US-03 | Claim Registration | Save and resume draft claim | 3 |
+| US-04 | Claim Registration | Generate unique Claim Reference Number | 1 |
+| US-05 | Document Upload | Upload and tag supporting documents | 5 |
+| US-06 | Document Upload | Preview, replace or delete uploaded files | 3 |
+| US-07 | Document Upload | Automatically virus-scan and compress files | 8 |
+| US-08 | Claim Tracking | Visual claim status timeline | 3 |
+| US-09 | Claim Tracking | View adjuster notes and document requests | 3 |
+| US-10 | Claim Tracking | Filter and search past and active claims | 2 |
+| US-11A | Settlement Notifications | Automated email status alerts | 3 |
+| US-11B | Settlement Notifications | SMS settlement alert and PDF | 5 |
+| US-12 | Settlement Notifications | Configure notification preferences | 2 |
+| US-13 | Settlement Notifications | View payout, deductibles and transfer date | 3 |
+| **Total** | **4 Epics** | **14 User Stories** | **49** |
+
+### Total Backlog Calculation
+
+Claim Registration:
+
+3 + 5 + 3 + 1 = **12 Story Points**
+
+Document Upload:
+
+5 + 3 + 8 = **16 Story Points**
+
+Claim Tracking:
+
+3 + 3 + 2 = **8 Story Points**
+
+Settlement Notifications:
+
+3 + 5 + 2 + 3 = **13 Story Points**
+
+**Total = 12 + 16 + 8 + 13 = 49 Story Points.**
+
+### Outlier Discussion Record – US-07
+
+**Story:** Automatically virus-scan and compress uploaded documents.
+
+**Initial Planning Poker Votes:**
+
+| Team Member | Initial Vote |
+|---|---:|
+| Backend Developer | 13 |
+| Frontend Developer | 3 |
+| QA Engineer | 8 |
+
+**Discussion:**
+
+The Frontend Developer initially assumed the task involved only displaying a file-upload progress indicator.
+
+The Backend Developer highlighted the complexity of integrating an external antivirus scanning API, handling infected files, managing quarantine states and performing asynchronous file compression.
+
+The QA Engineer highlighted the need to test different file formats, infected documents and scanning failures.
+
+**Final Consensus: 8 Story Points**
+
+After discussing the requirements, the team agreed that a reusable cloud security scanning API was already available. This reduced integration complexity, and the team reached a consensus of 8 Story Points.
+
+US-07 remains the highest-estimated story and requires careful handling of asynchronous operations and security failures.
+
+---
+
+## 6. JIRA Project and Board Setup
+
+### Project Details
+
+| Field | Value |
+|---|---|
+| Project Name | Insurance Claims Portal |
+| Project Key | ICP |
+| Project Type | Scrum |
+| Methodology | Agile |
+| Product Name | ClaimEase |
+| Sprint Duration | 2 Weeks |
+
+### Epics in JIRA
+
+1. Claim Registration
+2. Document Upload
+3. Claim Tracking
+4. Settlement Notifications
+
+### Story Workflow
+
+The JIRA board uses the following workflow:
+
+**To Do → In Progress → In Review → Done**
+
+| Status | Description |
+|---|---|
+| To Do | Story is created and waiting for development. |
+| In Progress | Developer is actively working on the story. |
+| In Review | Implementation is completed and awaiting review or QA verification. |
+| Done | Acceptance criteria are satisfied and Definition of Done is met. |
+
+### Definition of Done (DoD)
+
+A user story is considered Done only when all the following conditions are satisfied:
+
+1. Code is peer-reviewed and merged into the main branch.
+2. CI build completes successfully.
+3. Unit and API integration tests pass.
+4. Minimum test coverage of 80% is achieved.
+5. All Given / When / Then acceptance criteria are verified by QA.
+6. Security and input-validation checks are completed.
+7. No PII is exposed in application logs.
+8. No open Critical or High severity defects remain.
+9. Relevant documentation is updated.
+10. Product Owner accepts the completed story.
+
+### JIRA Board Configuration
+
+- Create a Scrum project named Insurance Claims Portal.
+- Create the four epics.
+- Import all 14 user stories.
+- Link each story to its corresponding epic.
+- Configure the story points field.
+- Configure the workflow columns.
+- Attach the Definition of Done to the project documentation.
+- Create and manage Sprints using the Scrum board.
+
+---
+
+## 7. One-Page Note – Roles, Events and Artifacts Used
+
+### 7.1 Scrum Roles
+
+**Product Owner (PO)**
+
+The Product Owner represents policyholders and the claims operations team. The PO manages and prioritises the Product Backlog, defines business requirements and accepts completed product increments.
+
+**Scrum Master**
+
+The Scrum Master facilitates Scrum events, helps the team follow Agile principles, removes blockers and supports continuous improvement.
+
+**Developers**
+
+The Developers form a cross-functional team consisting of UI/UX designers, frontend developers, backend developers and QA engineers. They collaborate to develop, test and deliver working product increments.
+
+### 7.2 Scrum Events
+
+**Sprint Planning**
+
+The team selects prioritised stories from the Product Backlog and establishes a Sprint Goal. For example, the first Sprint may focus on login, policy selection and claim registration.
+
+**Daily Scrum**
+
+A 15-minute daily meeting where Developers inspect progress toward the Sprint Goal and identify blockers.
+
+**Sprint Review**
+
+The team demonstrates completed features to stakeholders and gathers feedback. For example, the team demonstrates the claim registration and document upload workflows.
+
+**Sprint Retrospective**
+
+The team discusses what went well, what needs improvement and how to improve the next Sprint.
+
+**Sprint**
+
+A fixed-length iteration of two weeks during which the team develops and tests a potentially usable product increment.
+
+### 7.3 Scrum Artifacts
+
+**Product Backlog**
+
+An ordered list containing the four epics and 14 user stories, including priorities, acceptance criteria and story point estimates.
+
+**Sprint Backlog**
+
+A subset of Product Backlog items selected for the current Sprint, along with the team's plan to deliver them.
+
+**Increment**
+
+The working, tested and potentially usable product functionality delivered at the end of a Sprint that satisfies the Definition of Done.
+
+### 7.4 Supporting Agile Artifacts
+
+- **Product Goal:** The long-term objective of delivering a secure and transparent insurance claims portal.
+- **Sprint Goal:** The specific objective the team aims to achieve during a Sprint.
+- **Definition of Done:** The shared quality criteria that every completed story must satisfy.
+- **Burndown Chart:** Tracks remaining Sprint work over time.
+
+---
