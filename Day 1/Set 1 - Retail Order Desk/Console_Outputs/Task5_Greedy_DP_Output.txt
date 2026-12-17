@@ -1,0 +1,24 @@
+﻿=================================================================
+                RETAIL ORDER DESK
+                TASK 5: GREEDY AND DYNAMIC PROGRAMMING
+=================================================================
+Available Denominations : [1, 3, 4]
+Refund Amount           : 6
+
+--- GREEDY ALGORITHM ---
+Coins Used              : [4, 1, 1]
+Minimum Coins           : 3
+
+--- DYNAMIC PROGRAMMING ---
+Coins Used              : [3, 3]
+Minimum Coins           : 2
+
+--- PERFORMANCE COMPARISON ---
+Greedy Coin Count       : 3
+DP Coin Count           : 2
+Greedy Optimal          : False
+
+--- TIME COMPLEXITY ---
+Greedy Algorithm        : O(n log n + amount)
+Dynamic Programming     : O(amount ╫ n)
+=================================================================

@@ -1,0 +1,35 @@
+﻿=================================================================
+                RETAIL ORDER DESK
+                TASK 2: SORTING
+=================================================================
+Total Orders: 10000
+
+--- EXECUTION TIME COMPARISON ---
+Bubble Sort : 10.241361 seconds
+Merge Sort  : 0.031566 seconds
+Built-in Sort: 0.002583 seconds
+
+--- TOP 10 ORDERS BY AMOUNT ---
+Order ID       Customer ID    Amount         
+---------------------------------------------
+101467         C2975          9999           
+106596         C1109          9999           
+102530         C1321          9996           
+106467         C3192          9993           
+104508         C3377          9992           
+100013         C2409          9991           
+108061         C3894          9991           
+105081         C3533          9990           
+102135         C2209          9989           
+103135         C4949          9989           
+
+--- SORTING VALIDATION ---
+Bubble Sort Correct: True
+Merge Sort Correct: True
+Built-in Sort Correct: True
+
+--- TIME COMPLEXITY ---
+Bubble Sort : O(n▓)
+Merge Sort  : O(n log n)
+Built-in Sort: O(n log n)
+=================================================================

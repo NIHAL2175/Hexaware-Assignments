@@ -1,0 +1,78 @@
+﻿=================================================================
+                RETAIL ORDER DESK
+                TASK 3: DUPLICATE DETECTION
+=================================================================
+Total Orders              : 50000
+Duplicate Orders Detected : 500
+Duplicate Groups          : 500
+
+--- DUPLICATE ORDER DETAILS ---
+
+Customer ID : C3203
+Amount      : 3592
+Date & Time : 2026-12-15 18:08
+Order ID    : 100099
+Order ID    : 100100
+
+Customer ID : C1128
+Amount      : 4151
+Date & Time : 2026-12-12 06:26
+Order ID    : 100199
+Order ID    : 100200
+
+Customer ID : C2572
+Amount      : 3222
+Date & Time : 2026-12-16 19:40
+Order ID    : 100299
+Order ID    : 100300
+
+Customer ID : C1608
+Amount      : 1176
+Date & Time : 2026-12-11 10:27
+Order ID    : 100399
+Order ID    : 100400
+
+Customer ID : C3838
+Amount      : 2812
+Date & Time : 2026-12-14 23:30
+Order ID    : 100499
+Order ID    : 100500
+
+Customer ID : C4857
+Amount      : 9613
+Date & Time : 2026-12-11 18:06
+Order ID    : 100599
+Order ID    : 100600
+
+Customer ID : C2094
+Amount      : 5500
+Date & Time : 2026-12-13 10:27
+Order ID    : 100699
+Order ID    : 100700
+
+Customer ID : C1988
+Amount      : 3244
+Date & Time : 2026-12-15 23:45
+Order ID    : 100799
+Order ID    : 100800
+
+Customer ID : C2442
+Amount      : 7601
+Date & Time : 2026-12-11 23:06
+Order ID    : 100899
+Order ID    : 100900
+
+Customer ID : C3900
+Amount      : 2348
+Date & Time : 2026-12-10 03:05
+Order ID    : 100999
+Order ID    : 101000
+
+--- DATA STRUCTURES USED ---
+Set        : Tracks previously encountered combinations
+Dictionary : Groups orders with matching combinations
+
+--- TIME COMPLEXITY ---
+Average Time Complexity : O(n)
+Space Complexity        : O(n)
+=================================================================

@@ -1,0 +1,24 @@
+﻿=======================================================
+          RETAIL ORDER DESK
+          TASK 1: SEARCHING
+=======================================================
+Total Orders       : 50000
+Searching Order ID : 125000
+
+--- LINEAR SEARCH ---
+Order Found        : Yes
+Order Details      : {'orderId': 125000, 'customerId': 'C1920', 'amount': 296, 'createdAt': '2026-12-15 22:11:04'}
+Execution Time     : 0.00097520 seconds
+
+--- BINARY SEARCH ---
+Order Found        : Yes
+Order Details      : {'orderId': 125000, 'customerId': 'C1920', 'amount': 296, 'createdAt': '2026-12-15 22:11:04'}
+Execution Time     : 0.00000460 seconds
+
+--- PERFORMANCE COMPARISON ---
+Both algorithms returned the same result: True
+
+Time Complexity:
+Linear Search      : O(n)
+Binary Search      : O(log n)
+=======================================================

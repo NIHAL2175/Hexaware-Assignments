@@ -1,0 +1,31 @@
+﻿=================================================================
+                RETAIL ORDER DESK
+                TASK 4: STACK AND QUEUE
+=================================================================
+
+--- STACK: UNDO ORDER EDITS ---
+Current Stack: ['Order 100101: Amount changed to 2500', 'Order 100102: Address updated', 'Order 100103: Quantity changed to 3']
+Undo Operation 1: Order 100103: Quantity changed to 3
+Undo Operation 2: Order 100102: Address updated
+Remaining Stack: ['Order 100101: Amount changed to 2500']
+
+--- QUEUE: ORDER DISPATCH ---
+Dispatch Queue: ['Order 100101', 'Order 100102', 'Order 100103']
+Dispatched: Order 100101
+Dispatched: Order 100102
+Remaining Queue: ['Order 100103']
+
+--- PERFORMANCE COMPARISON ---
+Custom Stack       : 0.025593 seconds
+Python List Stack  : 0.008318 seconds
+Custom Queue       : 0.025636 seconds
+Python List Queue  : 18.752659 seconds
+Deque Queue        : 0.008824 seconds
+
+--- TIME COMPLEXITY ---
+Stack Push         : O(1)
+Stack Pop          : O(1)
+Queue Enqueue      : O(1)
+Queue Dequeue      : O(1) using deque
+List Queue Pop(0)  : O(n)
+=================================================================
