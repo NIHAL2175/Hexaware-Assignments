@@ -1,4 +1,4 @@
-# Hexaware Training – Technical Assignments and Hands-on Practice
+# Hexaware Training – Technical Assignments
 
 ## Overview
 
@@ -29,8 +29,6 @@ The repository serves as a centralized collection of daily assignments, source c
 
 ## Learning Outcomes
 
-Through the completion of these assignments, the training aims to develop the following competencies:
-
 - Ability to analyse and solve technical problems independently.
 - Practical understanding of programming concepts and data structures.
 - Ability to select appropriate algorithms for different problem scenarios.
@@ -46,10 +44,6 @@ Through the completion of these assignments, the training aims to develop the fo
 
 ## Repository Purpose
 
-This repository acts as a centralized record of the technical learning and practical implementation carried out throughout the Hexaware training program.
-
-It is intended for:
-
 - Maintaining daily technical assignments.
 - Tracking practical learning and implementation progress.
 - Documenting programming solutions and technical approaches.
@@ -64,5 +58,7 @@ It is intended for:
 This repository documents the learning, practical exercises and technical implementations completed as part of the Hexaware training program.
 
 Each assignment provides an opportunity to strengthen technical knowledge, apply concepts to practical business scenarios and develop industry-relevant software development skills.
+
+---
 
 **Learning by Doing | Building Through Practice | Growing as an Engineer**
