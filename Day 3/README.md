@@ -5,24 +5,32 @@
 ---
 
 ## Set 1 – Online Grocery Delivery Application (`OGD`)
-
-- **Full Assignment Solution (Tasks 1–6):** [Set1_Assignment_Solution.md](./Set1-Online-Grocery-Delivery/Set1_Assignment_Solution.md)
-- **DoR / DoD Document:** [DoR_and_DoD.md](./Set1-Online-Grocery-Delivery/DoR_and_DoD.md)
-- **JIRA Backlog Import CSV:** [Set1_jira_import.csv](./Set1-Online-Grocery-Delivery/Set1_jira_import.csv)
-- **JIRA Board & Backlog Screenshots:** Add screenshots to `Set1-Online-Grocery-Delivery/screenshots/`
+- Product vision and business requirements
+- Epics and user stories
+- MoSCoW prioritisation
+- INVEST principles and acceptance criteria
+- Story point estimation
+- Definition of Ready and Definition of Done
 
 ## Set 2 – Insurance Claims Portal (`ICP`)
-
-- **Full Assignment Solution (Tasks 1–6 & 1-Page Roles/Events/Artifacts Note):** [Set2_Assignment_Solution.md](./Set2-Insurance-Claims-Portal/Set2_Assignment_Solution.md)
-- **DoR / DoD Document:** [DoR_and_DoD.md](./Set2-Insurance-Claims-Portal/DoR_and_DoD.md)
-- **JIRA Backlog Import CSV:** [Set2_jira_import.csv](./Set2-Insurance-Claims-Portal/Set2_jira_import.csv)
-- **JIRA Board & Backlog Screenshots:** Add screenshots to `Set2-Insurance-Claims-Portal/screenshots/`
+- Product vision and stakeholder requirements
+- Epic and user story mapping
+- User story refinement using INVEST
+- Acceptance criteria
+- Story point estimation and Planning Poker
+- Definition of Ready and Definition of Done
 
 ## Set 3 – Hospital Appointment Booking Application (`HAB`)
+- Product vision and stakeholder mapping
+- Epic and user story creation
+- Value-versus-Effort prioritisation
+- INVEST principles and acceptance criteria
+- Story point estimation
+- Definition of Ready and Definition of Done
 
-- **Full Assignment Solution (Tasks 1–6):** [Set3_Assignment_Solution.md](./Set3-Hospital-Appointment-Booking/Set3_Assignment_Solution.md)
-- **DoR / DoD Checklist (6+6 Items):** [DoR_and_DoD.md](./Set3-Hospital-Appointment-Booking/DoR_and_DoD.md)
-- **JIRA Backlog Import CSV:** [Set3_jira_import.csv](./Set3-Hospital-Appointment-Booking/Set3_jira_import.csv)
-- **JIRA Board & Backlog Screenshots:** Add screenshots to `Set3-Hospital-Appointment-Booking/screenshots/`
+
+## Tools Used
+- Jira – Product backlog and sprint management
+- GitHub – Assignment documentation and version control
 
 ---
