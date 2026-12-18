@@ -60,5 +60,3 @@ This repository documents the learning, practical exercises and technical implem
 Each assignment provides an opportunity to strengthen technical knowledge, apply concepts to practical business scenarios and develop industry-relevant software development skills.
 
 ---
-
-**Learning by Doing | Building Through Practice | Growing as an Engineer**
