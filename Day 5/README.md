@@ -63,3 +63,5 @@
 - Inserting clinical notes with two different document structures
 - Querying clinical notes based on diagnosis
 - Preparing an ER diagram and documenting three design assumptions
+
+---
